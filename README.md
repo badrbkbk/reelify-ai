@@ -1,4 +1,4 @@
-> 🎬 **Reelify Starter is live** — the complete, production-ready version of this concept (studio UI, EN/AR/FR scripts, 9:16 export, BYOK OpenAI/Pexels/ElevenLabs) is available as a Next.js starter kit: https://payhip.com/b/NaH0J — live demo: https://reelify-starter-demo.vercel.app/studio
+> **MindReel Studio v1.1 is live** — viral line-head templates, upload & easy editing, karaoke captions: https://payhip.com/b/NaH0J · Live demo: https://reelify-starter-demo.vercel.app/studio
 > This public repo remains the early open skeleton.
  # 🎬 Reelify AI — AI Short Video Generator
 
